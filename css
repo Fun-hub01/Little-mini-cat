@@ -62,7 +62,7 @@ nav.solid{background:rgba(16,16,24,.82);backdrop-filter:blur(14px);padding-top:1
 #home::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(12,11,16,.7) 0,rgba(12,11,16,.25) 45%,transparent 70%),linear-gradient(0deg,rgba(12,11,16,.9) 0,transparent 40%)}
 .hero-in{position:relative;z-index:3;padding-top:140px;padding-bottom:clamp(48px,8vw,96px);width:100%}
 .hero-in h1{font-size:clamp(3.4rem,10.5vw,10rem);max-width:9ch;line-height:.92}
-.hero-in h1em{color:var(--champ)}
+.hero-in h1 em{color:var(--champ)}
 .hero-in p{max-width:34ch;margin:1.6rem 0 2.2rem;font-size:1.15rem;color:var(--champ)}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
 .scroll{position:absolute;left:52%;bottom:48px;z-index:3;font-size:.8rem;writing-mode:vertical-rl;display:flex;align-items:center;gap:12px;opacity:.7}
