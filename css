@@ -28,7 +28,7 @@ nav.solid{background:rgba(16,16,24,.82);backdrop-filter:blur(14px);padding-top:1
 .btn.gold{background:var(--amber);color:var(--mid)}
 .btn.gold:hover{background:var(--champ);transform:translateY(-2px)}
 .btn.ghost{border:1px solid rgba(250,247,241,.4)}
-.btn.ghost:hover{border-color:var(--champ);color: var(--champ)}
+.btn.ghost:hover{border-color:var(--champ);color:var(--champ)}
 .burger{display:none;background:none;border:0;color:inherit;width:48px;height:48px;cursor:pointer}
 .burger i{display:block;width:24px;height:1.5px;background:currentColor;margin:6px auto;transition:.3s}
 .burger[aria-expanded=true] i:first-child{transform:translateY(3.7px) rotate(45deg)}
@@ -67,14 +67,14 @@ nav.solid{background:rgba(16,16,24,.82);backdrop-filter:blur(14px);padding-top:1
 .cta{display:flex;gap:14px;flex-wrap:wrap}
 .scroll{position:absolute;left:52%;bottom:48px;z-index:3;font-size:.8rem;writing-mode:vertical-rl;display:flex;align-items:center;gap:12px;opacity:.7}
 .scroll b{width:1px;height:56px;background:linear-gradient(var(--amber),transparent);animation:drip 2.4s infinite}
-@keyframes drip{0% {transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:700px){.scroll{display:none}#home::after{background:linear-gradient(0deg,rgba(12,11,16,.95) 0,rgba(12,11,16,.4) 55%,rgba(12,11,16,.15) 100%)}}
 
 
 .hero-media{position:absolute;z-index:1;right:var(--pad);top:96px;bottom:40px;aspect-ratio:478/850;max-width:46vw;border-radius:240px 240px 14px 14px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.5)}
 .hero-media video{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:700px){.hero-media{inset:0;max-width:none;aspect-ratio:auto;border-radius:0;box-shadow:none}.hero-media video{object-position:50% 30%}}
-.credit a{border-bottom:1px solid var(--amber)} 
+.credit a{border-bottom:1px solid var(--amber)}
 /* world */
 .world{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,100px);align-items:center}
 .world .slot{aspect-ratio:4/5;border-radius:240px 240px 12px 12px}
