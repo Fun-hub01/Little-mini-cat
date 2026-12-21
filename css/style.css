@@ -1,4 +1,4 @@
-:root{--mid:#101018;--char:#191820;--black:#0C0B10;----amber:#D6A64B;--champ:#F2D9A2;--cream:#FFF5E8;--white:#FAF7F1;--lav:#A99BBF;
+:root{--mid:#101018;--char:#191820;--black:#0C0B10;--amber:#E8B85C;--champ:#F2D9A2;--cream:#FFF5E8;--white:#FAF7F1;--lav:#A99BBF;
 --serif:'Instrument Serif','Playfair Display',Georgia,serif;--sans:'Geist',Inter,system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
