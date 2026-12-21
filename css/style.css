@@ -1,34 +1,34 @@
 :root{--mid:#101018;--char:#191820;--black:#0C0B10;--amber:#D6A64B;--champ:#F2D9A2;--cream:#FFF5E8;--white:#FAF7F1;--lav:#A99BBF;
 --serif:'Instrument Serif','Playfair Display',Georgia,serif;--sans:'Geist',Inter,system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:var(--sans);background:var(--mid);color:var(--white);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:72 px}
+body{font-family:var (--sans);background:var (--mid);color:var (--white);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-img{display:block;max-width:100%}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
-h2{font-size:clamp(2.4rem,6vw,5.2rem)}
+:focus-visible{outline:2 px solid var (--amber);outline-offset:3 px}
+img{display:block;max-width:100 %}
+h1,h2,h3{font-family:var (--serif);font-weight:400;line-height:1.02;letter-spacing:-.01 em}
+h2{font-size:clamp (2.4 rem,6 vw,5.2 rem)}
 em{font-style:italic}
-.wrap{padding:0 var(--pad);max-width:1400px;margin:0 auto}
-section{position:relative;padding:clamp(80px,12vw,170px) 0}
-.light{background:var(--cream);color:var(--mid)}
-.kicker{font-size:.85rem;letter-spacing:.04em;color:var(--amber);margin-bottom:1.2rem}
+.wrap{padding:0 var (--pad);max-width:1400 px;margin:0 auto}
+section{position:relative;padding:clamp (80 px,12 vw,170 px) 0}
+.light{background:var (--cream);color:var (--mid)}
+.kicker{font-size:.85 rem;letter-spacing:.04 em;color:var (--amber);margin-bottom:1.2 rem}
 .light .kicker{color:#9a6f1c}
-p.lead{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2.2rem);line-height:1.3}
+p.lead{font-family:var (--serif);font-size:clamp (1.4 rem,2.6 vw,2.2 rem);line-height:1.3}
 /* progress + nav */
-#bar{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);z-index:100}
+#bar{position:fixed;top:0;left:0;height:2 px;width:100 %;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);z-index:100}
 nav{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad);transition:background .4s,padding .4s}
-nav.solid{background:rgba(16,16,24,.82);backdrop-filter:blur(14px);padding-top:12px;padding-bottom:12px}
-.logo{font-family:var(--serif);font-size:1.6rem;letter-spacing:.02em}
-.logo span{color:var(--amber)}
-.links{display:flex;gap:28px;align-items:center;font-size:.92rem}
-.links a:not(.btn){opacity:.8;transition:opacity .2s}
+nav.solid{background:rgba (16,16,24,.82);backdrop-filter:blur(14px);padding-top:12 px;padding-bottom:12 px}
+.logo{font-family:var (--serif);font-size:1.6 rem;letter-spacing:.02 em}
+.logo span{color:var (--amber)}
+.links{display:flex;gap:28 px;align-items:center;font-size:.92 rem}
+.links a:not(.btn){opacity:.8;transition:opacity .2 s}
 .links a:not(.btn):hover{opacity:1}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:500;font-size:.95rem;transition:transform .3s,background .3s,color .3s,border-color .3s;min-height:48px}
-.btn.gold{background:var(--amber);color:var(--mid)}
-.btn.gold:hover{background:var(--champ);transform:translateY(-2px)}
-.btn.ghost{border:1px solid rgba(250,247,241,.4)}
-.btn.ghost:hover{border-color:var(--champ);color:var(--champ)}
+.btn{display:inline-flex;align-items:center;gap:10 px;padding:14 px 6 px;border-radius:999 px;font-weight:500;font-size:.95 rem;transition:transform .3 s,background .3 s,color .3 s,border-color .3 s;min-height:48 px}
+.btn.gold{background:var (--amber);color:var (--mid)}
+.btn.gold:hover{background:var (--champ);transform:translate Y (-2 px)}
+.btn.ghost{border:1 px solid rgba (250,247,241,.4)}
+.btn.ghost:hover{border-color:var (--champ);color: var (--champ)}
 .burger{display:none;background:none;border:0;color:inherit;width:48px;height:48px;cursor:pointer}
 .burger i{display:block;width:24px;height:1.5px;background:currentColor;margin:6px auto;transition:.3s}
 .burger[aria-expanded=true] i:first-child{transform:translateY(3.7px) rotate(45deg)}
